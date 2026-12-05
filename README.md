@@ -1,23 +1,22 @@
-![Header](https://github.com/Jaloqa/Jaloqa/blob/main/assets/bc87e5124f8d2cfe810d403adc96ad01.gif)
+<div align="center">
 
-## 🚀 Passionate Web Developer | Crafting Modern, Scalable, and User-Centric Applications! 💻✨
+<img src="assets/bc87e5124f8d2cfe810d403adc96ad01.gif" width="100%" alt="" />
 
-Hey there! 👋 I'm a **curious problem solver** and **tech enthusiast** driven by a passion for building seamless and **interactive web experiences**. Whether it's crafting intuitive UIs or exploring new technologies—I'm all in! 
+# Mykola Rabotnikov
 
-### 🛠️ Tech Stack & Tools
-![JavaScript](https://img.shields.io/badge/-JavaScript-2D1C45?style=for-the-badge&logo=JavaScript) 
-![Node.js](https://img.shields.io/badge/-Node.JS-2D1C45?style=for-the-badge&logo=node.js) 
-![React](https://img.shields.io/badge/-React-2D1C45?style=for-the-badge&logo=react) 
-![Express](https://img.shields.io/badge/-Express.js-2D1C45?style=for-the-badge&logo=Express)
-![MongoDB](https://img.shields.io/badge/-MongoDB-2D1C45?style=for-the-badge&logo=mongodb)
-![MySQL](https://img.shields.io/badge/-MySQL-2D1C45?style=for-the-badge&logo=MySQL)  
+**.NET developer · Opole, Poland**
 
-### 📊 My GitHub Stats  
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=jaloqa&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="Jaloqa's GitHub Stats" />
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-mykola--rabotnikov-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mykola-rabotnikov/)
 
 
 
----
+### Stack
 
-🚀 **Let’s build something amazing together!** Feel free to connect, collaborate, and innovate.  
-💬 Always open to discussions on **new ideas, best practices, and cutting-edge tech!**  
+<p>
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,postgres,redis,rabbitmq,docker&theme=dark" alt="C#, .NET, PostgreSQL, Redis, RabbitMQ, Docker" />
+  <br />
+  <img src="https://skillicons.dev/icons?i=vue,nuxtjs,ts,githubactions,git,azure&theme=dark" alt="Vue, Nuxt, TypeScript, GitHub Actions, Git, Azure" />
+</p>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs?username=jaloqa&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+</div>
