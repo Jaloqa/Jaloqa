@@ -17,6 +17,4 @@
   <br />
   <img src="https://skillicons.dev/icons?i=vue,nuxtjs,ts,githubactions,git,azure&theme=dark" alt="Vue, Nuxt, TypeScript, GitHub Actions, Git, Azure" />
 </p>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=jaloqa&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
 </div>
